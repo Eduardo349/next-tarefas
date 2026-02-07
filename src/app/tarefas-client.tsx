@@ -3,7 +3,7 @@
 import { useState } from "react";
 import NovaTarefa from "@/components/NovaTarefa";
 import ListaTarefas from "@/components/ListaTarefas";
-import useContadorDeTarefas from "@/hooks/useContadorDeTarefas";
+import {useContadorDeTarefas} from "@/hooks/useContadorDeTarefas";
 
 type Tarefa = {
   id: number;

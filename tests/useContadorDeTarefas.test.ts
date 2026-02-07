@@ -1,11 +1,12 @@
 import { renderHook } from "@testing-library/react";
 import { useContadorDeTarefas } from "@/hooks/useContadorDeTarefas";
+import type { Tarefa } from "@/lib/tarefas";
 
 describe("useContadorDeTarefas", () => {
-  it("retorna quantidade correta de tarefas", () => {
-    const tarefas = [
-      { id: 1, titulo: "A" },
-      { id: 2, titulo: "B" },
+  it("retorna a quantidade correta de tarefas", () => {
+    const tarefas: Tarefa[] = [
+      { id: 1, titulo: "Estudar Next.js 15" },
+      { id: 2, titulo: "Aprender testes" },
     ];
 
     const { result } = renderHook(() =>

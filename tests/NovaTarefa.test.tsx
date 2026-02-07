@@ -5,7 +5,7 @@ describe("NovaTarefa", () => {
   it("renderiza input e botão", () => {
     render(<NovaTarefa onAdicionar={jest.fn()} />);
 
-    expect(screen.getByPlaceholderText("Nova tarefa")).toBeInTheDocument();
+    expect(screen.getByPlaceholderText("Digite uma tarefa")).toBeInTheDocument();
     expect(screen.getByText("Adicionar")).toBeInTheDocument();
   });
 
@@ -14,7 +14,7 @@ describe("NovaTarefa", () => {
 
     render(<NovaTarefa onAdicionar={mockAdicionar} />);
 
-    fireEvent.change(screen.getByPlaceholderText("Nova tarefa"), {
+    fireEvent.change(screen.getByPlaceholderText("Digite uma tarefa"), {
       target: { value: "Nova tarefa teste" },
     });
 
